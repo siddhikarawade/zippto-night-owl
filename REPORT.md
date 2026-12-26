@@ -1,6 +1,7 @@
 # Zippto Night Owl: are late-night orders making or losing money?
 
-Live dashboard: ADD LINK · Code: ADD REPO LINK
+Live dashboard: https://zippto-night-owl-s9qhjvvslbstgnyhwf43vu.streamlit.app/ 
+Code: https://github.com/siddhikarawade/zippto-night-owl.git
 
 ## 1. CFO memo
 
