@@ -1,0 +1,11 @@
+step,rows
+raw rows,340249
+UTC rows converted to IST,102224
+city values corrected,102359
+duplicate rows removed,3702
+test orders removed,900
+refund rows,10005
+cancelled rows excluded,8661
+refunds with no delivered order,0
+delivered orders (final),316981
+delivered with blank minutes,0

@@ -1,0 +1,81 @@
+
+-- Q1 delivered orders
+ delivered_orders
+           316981
+
+-- Q2 net GMV by city since launch
+     city     net_gmv
+Bengaluru 32123771.74
+   Mumbai 29164027.49
+ Gurugram 17017372.66
+Hyderabad 16815852.52
+
+-- Q3 night share of orders since launch
+ night_share_pct
+           16.89
+
+-- Q4 AOV since launch
+period    aov
+ night 475.08
+   day 575.30
+
+-- Q5 on-time pct since launch
+period  on_time_pct
+ night        80.31
+   day        66.58
+
+-- Q6 contribution margin per order since launch
+period  cm_per_order  cm_if_refunds_deducted
+   day         97.17                   94.88
+ night        -21.52                  -24.36
+
+-- Q7 night margin per order by city, worst first
+     city  night_cm_per_order
+Hyderabad              -52.14
+ Gurugram              -50.65
+   Mumbai               -9.41
+Bengaluru               -1.77
+
+-- Q8 night repeat rate
+ night_repeat_pct
+            85.72
+
+-- Q9 refund rate since launch
+period  refund_pct
+   day        1.81
+ night        2.72
+
+-- Q10 duplicate rows removed
+ rows
+ 3702
+
+-- Q11 raw rows stamped in UTC
+  rows
+102224
+
+-- Q12 night orders per assigned user since launch
+ free_delivery  control  lift_pct
+        0.7467   0.6501     14.85
+
+-- M2 margin by city and hour band since launch
+     city      hour_band  orders  cm_per_order
+Bengaluru 1) 00-04 night   10070         -1.77
+Bengaluru       2) 04-10    4866         98.01
+Bengaluru       3) 10-16   15604         98.86
+Bengaluru       4) 16-20   14848         96.97
+Bengaluru       5) 20-24   13361         94.44
+ Gurugram 1) 00-04 night    5239        -50.65
+ Gurugram       2) 04-10    2571         97.75
+ Gurugram       3) 10-16    8321         98.79
+ Gurugram       4) 16-20    7915         98.29
+ Gurugram       5) 20-24    6963         95.43
+Hyderabad 1) 00-04 night    5061        -52.14
+Hyderabad       2) 04-10    2635         97.38
+Hyderabad       3) 10-16    8323         97.53
+Hyderabad       4) 16-20    7749         97.89
+Hyderabad       5) 20-24    6874         95.72
+   Mumbai 1) 00-04 night    8973         -9.41
+   Mumbai       2) 04-10    4457         97.36
+   Mumbai       3) 10-16   14272         98.29
+   Mumbai       4) 16-20   13445         97.32
+   Mumbai       5) 20-24   12179         95.52
